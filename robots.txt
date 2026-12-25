@@ -1,5 +1,5 @@
 # robots.txt for Makrana Friends Group
-# Site: https://friends.freebuff.site/
+# Site: https://friendsmakrana.vercel.app/
 
 User-agent: *
 Allow: /
@@ -39,4 +39,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://friends.freebuff.site/sitemap.xml
+Sitemap: https://friendsmakrana.vercel.app/sitemap.xml

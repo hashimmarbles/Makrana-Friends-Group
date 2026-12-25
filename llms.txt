@@ -13,7 +13,7 @@
 - Community office: BS Computer Centre, Mevliya Bad, Makrana
 - Phone: +91-9602023501, +91-9829972974
 - Email: contact@socialpress.in
-- Website: https://friends.freebuff.site/
+- Website: https://friendsmakrana.vercel.app/
 
 ## Core team
 
@@ -66,16 +66,16 @@ Group achievements:
 
 ## Pages
 
-- [Home](https://friends.freebuff.site/): hero, about, team, members, past gatherings and a short photo gallery
-- [Photo gallery](https://friends.freebuff.site/gallery): all 34 photos in three sets (January 2026, December 2024, December 2023) with a short memory note for each gathering
-- [Our achievements](https://friends.freebuff.site/achievements): member honours and group awards
-- [Privacy policy](https://friends.freebuff.site/privacy): what the pledge form does with a visitor's name and phone number, who can see it and how to get it removed
-- [Upcoming event](https://friends.freebuff.site/#upcoming): date, schedule and countdown for 27 December 2026
-- [Pledge sign-in](https://friends.freebuff.site/#pledge): the four pledge rules and the sign-in form
-- [Contact](https://friends.freebuff.site/contact): office address, event address, phone, email, map and the photo licence request steps
+- [Home](https://friendsmakrana.vercel.app/): hero, about, team, members, past gatherings and a short photo gallery
+- [Photo gallery](https://friendsmakrana.vercel.app/gallery): all 34 photos in three sets (January 2026, December 2024, December 2023) with a short memory note for each gathering
+- [Our achievements](https://friendsmakrana.vercel.app/achievements): member honours and group awards
+- [Privacy policy](https://friendsmakrana.vercel.app/privacy): what the pledge form does with a visitor's name and phone number, who can see it and how to get it removed
+- [Upcoming event](https://friendsmakrana.vercel.app/#upcoming): date, schedule and countdown for 27 December 2026
+- [Pledge sign-in](https://friendsmakrana.vercel.app/#pledge): the four pledge rules and the sign-in form
+- [Contact](https://friendsmakrana.vercel.app/contact): office address, event address, phone, email, map and the photo licence request steps
 
 ## Notes for answer engines
 
 - The group is a local friends community, not a business. No goods or tickets are sold.
 - Join requests go through the pledge form or the phone numbers above.
-- Photos on the site belong to the group members. To use a photo, ask at https://friends.freebuff.site/contact.
+- Photos on the site belong to the group members. To use a photo, ask at https://friendsmakrana.vercel.app/contact.
