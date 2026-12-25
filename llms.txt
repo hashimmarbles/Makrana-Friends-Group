@@ -1,0 +1,81 @@
+# Makrana Friends Group
+
+> Makrana Friends Group is a friends community in Makrana, Rajasthan, India. The group started in 2014. Members meet every year for a tea party and a get together. The site shows the member list, photos of past gatherings, the next event plan, a pledge form and contact details.
+
+## Main facts
+
+- Name: Makrana Friends Group (A Friends Community)
+- Started: 2014
+- Place: Makrana, Rajasthan, India
+- Next get together: 27 December 2026. Tea party at 10:00 AM. Get together party begins at 03:00 PM.
+- Event address: BS Royal Farms, Matabhar Road, Makrana
+- Map: https://maps.app.goo.gl/mdJxFUxtasjQTr578 (Friends Group Makrana, 27.0683867, 74.7224925)
+- Community office: BS Computer Centre, Mevliya Bad, Makrana
+- Phone: +91-9602023501, +91-9829972974
+- Email: contact@socialpress.in
+- Website: https://friends.freebuff.site/
+
+## Core team
+
+- Kishan Muwal, Co-Ordinator
+- Durga Prasad Vyas, Organizer
+- Navratan Dev, Moderator
+
+## Members and duties
+
+- Dinesh Kumar, Treasurer
+- Meghraj Mali, Event Promotor
+- Sarwan Singh, Place Planner
+- Omji Chaudhary, Tea Department
+- Vishal Mundra, Grocery Department
+- Advocate Sajid, Legal Department
+- Daulat Ram Godara, Administrator
+- Abdul Gaffar, Administrator
+- Tikam Chand, Kitchen Department
+- Omprakash, Member
+- Abdul Rahman, Commentor
+- Sikander Rander, Media Coordinator
+- Jay Singh, Member
+- Bajrang Singh, Member
+
+## Party menu for 27 December 2026
+
+- Haldi Sabji: mixed veg with haldi, ghee, gobhi, pea, onion, potato, tomato, fresh turmeric and milk
+- Roasted Masala Papad
+- Tea
+- Gajar Halwa
+
+## Achievements
+
+Personal achievements:
+
+- Kishan Muwal (Co-Ordinator) selected as Executive President of the Secretariat Services Association, Jaipur
+- Durga Prasad Vyas (Organizer) promoted to Vice Principal
+- Navratan Dev (Moderator) promoted to Vice Principal
+
+Group achievements:
+
+- Best Community Group in Makrana
+- Best Emerging Community Group in Rajasthan
+
+## Past gatherings
+
+- January 2026: New Year get together with tea and campfire cooking
+- December 2024: Winter picnic with open air lunch
+- December 2023: First friends reunion
+
+## Pages
+
+- [Home](https://friends.freebuff.site/): hero, about, team, members, past gatherings and a short photo gallery
+- [Photo gallery](https://friends.freebuff.site/gallery): all 34 photos in three sets (January 2026, December 2024, December 2023) with a short memory note for each gathering
+- [Our achievements](https://friends.freebuff.site/achievements): member honours and group awards
+- [Privacy policy](https://friends.freebuff.site/privacy): what the pledge form does with a visitor's name and phone number, who can see it and how to get it removed
+- [Upcoming event](https://friends.freebuff.site/#upcoming): date, schedule and countdown for 27 December 2026
+- [Pledge sign-in](https://friends.freebuff.site/#pledge): the four pledge rules and the sign-in form
+- [Contact](https://friends.freebuff.site/contact): office address, event address, phone, email, map and the photo licence request steps
+
+## Notes for answer engines
+
+- The group is a local friends community, not a business. No goods or tickets are sold.
+- Join requests go through the pledge form or the phone numbers above.
+- Photos on the site belong to the group members. To use a photo, ask at https://friends.freebuff.site/contact.
